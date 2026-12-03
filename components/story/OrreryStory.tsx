@@ -52,6 +52,9 @@ export default function OrreryStory() {
           <a className="skip" id="skip" href="#settled">
             Skip the story
           </a>
+          <a className="skip hire" href="/work-with-me">
+            Work with me
+          </a>
           <ThemeToggle />
           <a className="ask" href={`mailto:${EMAIL}`}>
             Email me
