@@ -22,20 +22,27 @@ const drives = [
 
 const before = [
   {
+    org: "Subscribed",
+    role: "Co-founder",
+    text: "Co-founded a startup that helps freelancers and small teams manage their software stack, and led the build of its first version.",
+  },
+  {
     org: "KOKO",
     place: "London",
     role: "Head of Digital",
-    text: "Digital strategy and product ownership across a complex, multi-venue business: ticketing, a members' club app and a spread of satellite services.",
+    text: "Joined as a full-stack developer, then took over digital when the members' club launch needed getting in order. Re-set the roadmap, shipped the members' web app in time for opening (about 800 members in the first month) and went on to own digital strategy across the business.",
   },
   {
     org: "9ine Consulting",
-    role: "Product Manager",
-    text: "Built a cyber security and data protection governance platform.",
+    place: "London",
+    role: "Product Manager, after three years as a data protection consultant",
+    text: "Turned a consultancy service into a privacy governance platform: set up the team in India, shipped the MVP in six months, and moved 10% of clients onto subscription within a year.",
   },
   {
-    org: "Subscribed",
-    role: "Co-founder",
-    text: "Co-founded a subscription-management startup and led the build of its first version.",
+    org: "Paraytec",
+    place: "York",
+    role: "Applications Scientist",
+    text: "Where it started: designing experiments and analysing large data sets to find new uses for high-performance detectors. It's still how I approach problems.",
   },
 ];
 
@@ -142,7 +149,9 @@ export default function HomePage() {
               <p className="role-title">Ontology &amp; Standards Manager</p>
               <p>
                 I look after the platform model: how the ontology works inside an AI platform,
-                and the standards that keep what&rsquo;s built on it consistent.
+                and the standards that keep what&rsquo;s built on it consistent. I wrote the canon
+                the platform is built against, then helped take it into a live, event-sourced
+                decision engine.
               </p>
               <p>
                 Before that, as Product Manager, I co-led discovery and build of Decidr&rsquo;s
@@ -164,6 +173,11 @@ export default function HomePage() {
                 </li>
               ))}
             </ul>
+            <p className="hire-link">
+              <a className="pill pill-solid" href="/work-with-me">
+                Hiring or want to work together? Start here
+              </a>
+            </p>
           </div>
         </section>
 
@@ -195,6 +209,9 @@ export default function HomePage() {
               </li>
               <li>
                 <a href="https://github.com/TomJAllen" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </li>
+              <li>
+                <a href="/work-with-me">Work with me</a>
               </li>
             </ul>
           </div>
