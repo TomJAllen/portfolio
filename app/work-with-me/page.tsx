@@ -6,7 +6,7 @@ const EMAIL = "hello@tomjallen.me";
 export const metadata: Metadata = {
   title: "Work with Tom J Allen | AI platform & ontology, Sydney",
   description:
-    "Tom J Allen turns complex businesses into coherent models that AI platforms can be built on: ontology, knowledge graphs and platform standards, with twelve years across science, data protection, engineering and product.",
+    "Tom J Allen turns complex businesses into coherent models that AI platforms can be built on: ontology, knowledge graphs and platform standards, with twelve years across biotechnology, data protection, cyber security, engineering and product.",
   alternates: { canonical: "/work-with-me" },
 };
 
@@ -98,7 +98,7 @@ export default function WorkWithMe() {
               stand on, and I lead through design judgement and craft standards.
             </p>
             <p className="section-intro">
-              Twelve years across science, data protection, engineering and product. That mix is
+              Twelve years across biotechnology, data protection, cyber security, engineering and product. That mix is
               the point: a scientist&rsquo;s habit of making ideas testable, and enough hands-on
               build to know what an engineer needs to hear.
             </p>
