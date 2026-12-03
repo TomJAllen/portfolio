@@ -52,7 +52,7 @@ export default function OrreryStory() {
           <a className="skip" id="skip" href="#settled">
             Skip the story
           </a>
-          <a className="skip" href="/work-with-me">
+          <a className="skip hire" href="/work-with-me">
             Work with me
           </a>
           <ThemeToggle />

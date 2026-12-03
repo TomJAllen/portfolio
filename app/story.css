@@ -525,3 +525,10 @@ body::before {
     height: 100svh;
   }
 }
+
+/* no room for a third link on a phone: the page is still linked from Work and Contact */
+@media (max-width: 480px) {
+  .strip-right .hire {
+    display: none;
+  }
+}
